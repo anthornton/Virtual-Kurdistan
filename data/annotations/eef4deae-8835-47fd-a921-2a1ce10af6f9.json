@@ -264,6 +264,22 @@
       ],
       "tags": [],
       "uuid": "06efeb5a-c2a4-471a-8918-b250ea1e2ce3"
+    },
+    {
+      "start_time": 1731,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Seventh song:"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "a1bb2490-ad0b-496f-a8fb-1a13b8c82249"
     }
   ],
   "set": "Default",
