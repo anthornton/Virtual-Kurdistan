@@ -104,6 +104,22 @@
       ],
       "tags": [],
       "uuid": "3834885e-5082-40bc-9ac6-729b770213e0"
+    },
+    {
+      "start_time": 580,
+      "end_time": 780,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Third song:"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "8df4fd9e-78a0-473f-80ed-28145f03ccf5"
     }
   ],
   "set": "Default",
