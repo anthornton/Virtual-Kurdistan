@@ -15,6 +15,31 @@
       ],
       "tags": [],
       "uuid": "312f8b42-145e-4ba7-a98c-091909a0984d"
+    },
+    {
+      "start_time": 14,
+      "end_time": 180,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "First song: "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Genre",
+          "tag": "Popular"
+        },
+        {
+          "category": "Genre",
+          "tag": "Stranbej"
+        }
+      ],
+      "uuid": "f7810685-a587-4c65-9145-2e62de92f7d1"
     }
   ],
   "set": "Default",
