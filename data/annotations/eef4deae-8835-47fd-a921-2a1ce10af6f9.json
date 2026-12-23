@@ -56,6 +56,22 @@
       ],
       "tags": [],
       "uuid": "099fb6db-853f-4639-981c-90abba7385dc"
+    },
+    {
+      "start_time": 224,
+      "end_time": 360,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Start of second song:"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "a7a13933-60d7-45be-836a-b19c390071a0"
     }
   ],
   "set": "Default",
