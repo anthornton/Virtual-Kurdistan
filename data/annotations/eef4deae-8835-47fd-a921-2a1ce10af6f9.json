@@ -27,6 +27,14 @@
               "text": "First song: "
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Berivane"
+            }
+          ]
         }
       ],
       "tags": [
