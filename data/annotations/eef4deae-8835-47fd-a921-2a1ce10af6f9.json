@@ -208,6 +208,22 @@
       ],
       "tags": [],
       "uuid": "e6dd3c84-1557-4662-8caa-de160451b56e"
+    },
+    {
+      "start_time": 1395,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ciwan speaks with the crowd again in Kurdish."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "a33c410d-363b-46a3-a4d8-6d79a59b33d5"
     }
   ],
   "set": "Default",
