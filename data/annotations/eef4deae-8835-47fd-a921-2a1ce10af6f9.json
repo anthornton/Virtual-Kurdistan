@@ -248,6 +248,22 @@
       ],
       "tags": [],
       "uuid": "eeea6be5-2568-4486-bb22-b6c8309231c8"
+    },
+    {
+      "start_time": 1711,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ciwan speaks a bit again."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "06efeb5a-c2a4-471a-8918-b250ea1e2ce3"
     }
   ],
   "set": "Default",
