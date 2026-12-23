@@ -107,13 +107,21 @@
     },
     {
       "start_time": 580,
-      "end_time": 780,
+      "end_time": 750,
       "annotation": [
         {
           "type": "paragraph",
           "children": [
             {
               "text": "Third song:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zirave (?)"
             }
           ]
         }
