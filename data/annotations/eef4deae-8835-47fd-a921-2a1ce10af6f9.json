@@ -1,5 +1,22 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 15,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Introduction to the live video."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "312f8b42-145e-4ba7-a98c-091909a0984d"
+    }
+  ],
   "set": "Default",
   "event_id": "69cda516-f024-4b5b-a2dc-9440a74db658",
   "source_id": "02fe685d-1b4a-43ae-98ab-de896ed10f17"
