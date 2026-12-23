@@ -40,6 +40,22 @@
         }
       ],
       "uuid": "f7810685-a587-4c65-9145-2e62de92f7d1"
+    },
+    {
+      "start_time": 195,
+      "end_time": 200,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ciwan tries to speak to the crowd here, but the cheering makes it difficult to hear what he is saying."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "099fb6db-853f-4639-981c-90abba7385dc"
     }
   ],
   "set": "Default",
