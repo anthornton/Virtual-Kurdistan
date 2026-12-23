@@ -152,6 +152,22 @@
       ],
       "tags": [],
       "uuid": "d710b293-d6e2-43f1-96f3-0477f1393c08"
+    },
+    {
+      "start_time": 970,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ciwan Haco speaks to the audience for an extended periodagain primarily in Kurdish, but also thanks them in Turkish briefly."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "c5269e63-6e7d-46b0-b383-c8dcfd422224"
     }
   ],
   "set": "Default",
