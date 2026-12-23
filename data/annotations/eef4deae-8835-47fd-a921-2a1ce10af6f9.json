@@ -65,7 +65,15 @@
           "type": "paragraph",
           "children": [
             {
-              "text": "Start of second song:"
+              "text": "Start of second song: "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zine"
             }
           ]
         }
