@@ -168,6 +168,22 @@
       ],
       "tags": [],
       "uuid": "c5269e63-6e7d-46b0-b383-c8dcfd422224"
+    },
+    {
+      "start_time": 1034,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Video cuts to him with a young girl on stage."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "9bc12fab-31f8-4787-ac87-705f24606688"
     }
   ],
   "set": "Default",
