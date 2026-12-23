@@ -88,6 +88,22 @@
       ],
       "tags": [],
       "uuid": "a7a13933-60d7-45be-836a-b19c390071a0"
+    },
+    {
+      "start_time": 552,
+      "end_time": 612,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ciwan speaks to the crowd again, it is much easier to hear in the balance."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "3834885e-5082-40bc-9ac6-729b770213e0"
     }
   ],
   "set": "Default",
