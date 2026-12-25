@@ -177,6 +177,22 @@
         }
       ],
       "uuid": "2f05a1a2-de55-4181-aa59-1c00ee71e470"
+    },
+    {
+      "start_time": 261,
+      "end_time": 300,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Return of descending melody"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "8aea0a35-d9e8-4880-bf8b-e78b7a043542"
     }
   ],
   "set": "Default",
