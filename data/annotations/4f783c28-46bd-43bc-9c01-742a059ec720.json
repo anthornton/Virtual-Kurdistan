@@ -156,6 +156,27 @@
       ],
       "tags": [],
       "uuid": "e503fbc5-c0de-4980-a51a-ec0ba0fecd57"
+    },
+    {
+      "start_time": 179,
+      "end_time": 195,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Descending melody - hijaz pentatonic? meant to invoke \"east\" amidst the pop arrangement"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Musical Features",
+          "tag": "Modality"
+        }
+      ],
+      "uuid": "2f05a1a2-de55-4181-aa59-1c00ee71e470"
     }
   ],
   "set": "Default",
