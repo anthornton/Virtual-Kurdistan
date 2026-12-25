@@ -198,6 +198,22 @@
         }
       ],
       "uuid": "8aea0a35-d9e8-4880-bf8b-e78b7a043542"
+    },
+    {
+      "start_time": 337,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Jet flying overhead being used as a crescendo"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "06005b2a-38de-4d4f-a45f-9b10cb0d0a22"
     }
   ],
   "set": "Default",
