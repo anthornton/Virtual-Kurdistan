@@ -214,6 +214,22 @@
       ],
       "tags": [],
       "uuid": "06005b2a-38de-4d4f-a45f-9b10cb0d0a22"
+    },
+    {
+      "start_time": 414,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Text on screen: \"This video is dedicated to..."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "9e5943c4-58a6-43e7-8f71-eb9bd302a7ac"
     }
   ],
   "set": "Default",
