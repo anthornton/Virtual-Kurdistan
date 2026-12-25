@@ -255,12 +255,25 @@
           "type": "paragraph",
           "children": [
             {
-              "text": "Helly films this in a vlogging style and she talks about where she is in proximity to the actual fighting between the Peshmerga and ISIS (3 km away). There is a very subtle rhythmic beat put underneath the clip. One is able to hear live rounds being fired in the distance of the vlog."
+              "text": "Helly films this in a vlogging style and she talks about where she is in proximity to the actual fighting between the Peshmerga and ISIS (3 km away). There is a very subtle rhythmic beat put underneath the clip. One is able to hear live rounds being fired in the distance of the vlog. She is focused intently on where the sounds of gunfire are coming from and is not able to focus on finishing the sentences she is trying to say to the camera. At the end of this footage, someone close to her returns fire. The sound/recoil of the gun causes her to flinch and duck for cover. "
             }
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Original Source (Samples, Lyrics, Etc.)",
+          "tag": "Embedded AV Footage"
+        },
+        {
+          "category": "Soundscape",
+          "tag": "Gun shots"
+        },
+        {
+          "category": "Soundscape",
+          "tag": "Speaking"
+        }
+      ],
       "uuid": "cceb3a0c-72ad-45f6-9cec-9f1df6fa9f6a"
     }
   ],
