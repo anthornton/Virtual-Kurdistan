@@ -180,18 +180,23 @@
     },
     {
       "start_time": 261,
-      "end_time": 300,
+      "end_time": 285,
       "annotation": [
         {
           "type": "paragraph",
           "children": [
             {
-              "text": "Return of descending melody"
+              "text": "Return of descending melody - instruments definitely include a synthesized oud, but also flute?"
             }
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "Musical Features",
+          "tag": "Modality"
+        }
+      ],
       "uuid": "8aea0a35-d9e8-4880-bf8b-e78b7a043542"
     }
   ],
